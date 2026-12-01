@@ -99,6 +99,38 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      {/* Featured Products */}
+      <section className="py-12 px-4 bg-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-2xl font-bold text-gray-900 text-center mb-8">Featured Products</h2>
+          <p className="text-gray-600 text-center mb-12">
+            Explore popular products from our trusted vendors.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {[1, 2, 3, 4].map((i) => (
+              <div key={i} className="bg-white p-6 rounded-xl shadow-sm border border-gray-200 hover:shadow-md transition text-center">
+                <div className="w-16 h-16 bg-indigo-100 rounded-lg mx-auto mb-4 flex items-center justify-center text-indigo-600 text-xl font-bold">
+                  P{i}
+                </div>
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">Product {i}</h3>
+                <p className="text-gray-600 text-sm mb-4">
+                  High-quality product from verified vendors on the marketplace.
+                </p>
+                <div className="flex items-center justify-between">
+                  <span className="text-indigo-600 font-bold">$29.99</span>
+                  <Link
+                    to="/products"
+                    className="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition"
+                  >
+                    View
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
     </div>
   );
 };
