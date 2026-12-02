@@ -67,6 +67,10 @@ This branch (`feature/testing-deployment`) is used for deployment testing and co
 
 Pull requests are welcome. Please open an issue first to discuss proposed changes.
 
+- Fork the repo and create a feature branch
+- Commit your changes with clear messages
+- Open a PR targeting `develop`
+
 ## License
 
 MIT
