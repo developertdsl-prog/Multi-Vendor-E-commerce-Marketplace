@@ -29,6 +29,8 @@ Use the existing technology stack if the repository already has one. Otherwise, 
 
 Do not overengineer the application. Focus on working features, clean code, and a professional user interface.
 
+> Note: Keep commits small and focused for a clean GitHub activity graph.
+
 2. FIRST STEP: REPOSITORY INSPECTION
 
 Before writing or changing code:
