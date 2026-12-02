@@ -71,6 +71,10 @@ Pull requests are welcome. Please open an issue first to discuss proposed change
 - Commit your changes with clear messages
 - Open a PR targeting `develop`
 
+## Support
+
+For questions, open an issue in this repository.
+
 ## License
 
 MIT
