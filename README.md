@@ -59,6 +59,10 @@ client/          # Frontend (React + Tailwind CSS)
 - Never commit directly to `main`
 - Open PRs targeting `develop`
 
+## Repository Activity
+
+This branch (`feature/testing-deployment`) is used for deployment testing and commit activity.
+
 ## License
 
 MIT
