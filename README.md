@@ -63,6 +63,10 @@ client/          # Frontend (React + Tailwind CSS)
 
 This branch (`feature/testing-deployment`) is used for deployment testing and commit activity.
 
+## Contributing
+
+Pull requests are welcome. Please open an issue first to discuss proposed changes.
+
 ## License
 
 MIT
